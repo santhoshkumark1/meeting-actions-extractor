@@ -1,0 +1,9 @@
+{
+  "transcript": "02_orchard_row_suppliers",
+  "action_items": [
+    {"task": "Call Greenfield Co-op about the late deliveries", "owner": "Dana Whitfield", "due_date": "2026-10-05"},
+    {"task": "Pull the spoilage numbers for September", "owner": "Raj Patel", "due_date": null},
+    {"task": "Update the vendor contract template with clearer late penalties", "owner": "Sam Okafor", "due_date": "2026-10-15"}
+  ],
+  "notes": "Contract template was reassigned from Lena to Sam. Raj declined audit prep, so it is not an action item."
+}

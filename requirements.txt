@@ -1,0 +1,4 @@
+anthropic==2.23.0
+# HTTP library the anthropic SDK is built on; the tests use it to construct SDK error objects.
+httpx2==2.18.1
+pytest==9.2.0

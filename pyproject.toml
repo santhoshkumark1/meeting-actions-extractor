@@ -1,0 +1,9 @@
+[project]
+name = "meeting-actions-extractor"
+version = "0.1.0"
+description = "Claude turns meeting transcripts into grounded, human-approved action items"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

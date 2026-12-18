@@ -1,0 +1,8 @@
+{
+  "transcript": "04_tidewell_board",
+  "action_items": [
+    {"task": "Send the draft budget to the board", "owner": "Grace Liu", "due_date": "2026-12-10"},
+    {"task": "Book the community hall for the annual meeting", "owner": "Omar Haddad", "due_date": "2026-12-19"}
+  ],
+  "notes": "Felix's grant research is explicitly tentative ('no promises'), so it is not a firm commitment."
+}

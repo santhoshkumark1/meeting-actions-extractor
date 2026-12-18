@@ -1,0 +1,13 @@
+TITLE: IT operations standup
+COMPANY: Kestrel Bay Clinic (fictional)
+DATE: 2026-11-10
+ATTENDEES: Ana Lima, Ben Carter, Chloe Park
+---
+[00:00] Ana Lima: Quick one today. The guest Wi-Fi password leaked onto a review site.
+[00:08] Ana Lima: I'll rotate the shared Wi-Fi password by tomorrow.
+[00:15] Ben Carter: Front desk laptops are failing again. Two wouldn't boot this morning.
+[00:22] Ben Carter: I'll order replacement laptops for the front desk this week.
+[00:34] Chloe Park: After last month's phishing email we need training.
+[00:40] Chloe Park: I'll schedule a phishing awareness session for staff sometime next month.
+[00:51] Ben Carter: Someone should look at the printer in exam room two, it jams constantly.
+[00:58] Ana Lima: Let's log it and see if it keeps happening. That's all, thanks.

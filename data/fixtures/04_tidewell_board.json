@@ -1,0 +1,8 @@
+{"action_items": [
+  {"task": "Send the draft budget to the board", "owner": "Grace Liu", "due_date": "2026-12-10", "confidence": 0.93,
+   "quote": "I'll send the draft budget to the board by next Thursday."},
+  {"task": "Book the community hall for the annual meeting", "owner": "Omar Haddad", "due_date": "2026-12-19", "confidence": 0.95,
+   "quote": "I'll book the community hall for the annual meeting by December 19th."},
+  {"task": "Look into state grant options", "owner": "Felix Moreno", "due_date": null, "confidence": 0.35,
+   "quote": "I might be able to look into state grant options, but no promises."}
+]}

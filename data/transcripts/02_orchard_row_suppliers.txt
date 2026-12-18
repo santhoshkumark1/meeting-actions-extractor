@@ -1,0 +1,16 @@
+TITLE: Monthly supplier review
+COMPANY: Orchard Row Foods (fictional)
+DATE: 2026-10-02
+ATTENDEES: Dana Whitfield, Raj Patel, Lena Fischer, Sam Okafor
+---
+[00:00] Dana Whitfield: Main issue this month is the late deliveries from Greenfield Co-op.
+[00:09] Raj Patel: Three late trucks in two weeks. Someone needs to escalate.
+[00:15] Dana Whitfield: I'll call Greenfield Co-op about the late deliveries on Monday.
+[00:27] Lena Fischer: We should also look at spoilage. Raj, do you have numbers?
+[00:33] Raj Patel: Not yet. I'll pull the spoilage numbers for September.
+[00:44] Lena Fischer: And I'll update the vendor contract template so late penalties are clearer.
+[00:51] Lena Fischer: Actually, Sam, can you take that? I'm out all next week.
+[00:56] Sam Okafor: Sure, I'll update the contract template and get it done by the 15th.
+[01:08] Dana Whitfield: Raj, could you also own the audit prep?
+[01:12] Raj Patel: I can't take on the audit prep this month, sorry. My plate is full.
+[01:18] Dana Whitfield: Understood, we'll revisit it next meeting.

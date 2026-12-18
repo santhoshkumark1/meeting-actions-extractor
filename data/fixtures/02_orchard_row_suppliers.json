@@ -1,0 +1,8 @@
+{"action_items": [
+  {"task": "Call Greenfield Co-op about late deliveries", "owner": "Dana Whitfield", "due_date": "2026-10-05", "confidence": 0.94,
+   "quote": "I'll call Greenfield Co-op about the late deliveries on Monday."},
+  {"task": "Pull the September spoilage numbers", "owner": "Raj Patel", "due_date": null, "confidence": 0.86,
+   "quote": "I'll pull the spoilage numbers for September."},
+  {"task": "Update the vendor contract template so late penalties are clearer", "owner": "Sam Okafor", "due_date": "2026-10-15", "confidence": 0.84,
+   "quote": "Sure, I'll update the contract template and get it done by the 15th."}
+]}

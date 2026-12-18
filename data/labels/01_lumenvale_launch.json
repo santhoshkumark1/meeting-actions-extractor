@@ -1,0 +1,9 @@
+{
+  "transcript": "01_lumenvale_launch",
+  "action_items": [
+    {"task": "Send the updated pricing deck to the sales team", "owner": "Marcus Ode", "due_date": "2026-09-16"},
+    {"task": "Fix the login timeout bug", "owner": "Elena Voss", "due_date": "2026-09-18"},
+    {"task": "Draft the customer FAQ", "owner": "Tomas Brandt", "due_date": "2026-09-30"}
+  ],
+  "notes": "API docs are already done; onboarding videos have no owner and were deferred."
+}

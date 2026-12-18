@@ -1,0 +1,8 @@
+{"action_items": [
+  {"task": "Send the updated pricing deck to the sales team", "owner": "Marcus Ode", "due_date": "2026-09-16", "confidence": 0.95,
+   "quote": "I'll send the updated pricing deck to the sales team by Wednesday."},
+  {"task": "Fix the login timeout bug before the release", "owner": "Elena Voss", "due_date": "2026-09-18", "confidence": 0.93,
+   "quote": "I'll fix the login timeout bug before Friday's release."},
+  {"task": "Draft the customer FAQ", "owner": "Tomas Brandt", "due_date": "2026-09-30", "confidence": 0.88,
+   "quote": "I can draft the customer FAQ. I'll have it ready by the end of the month."}
+]}

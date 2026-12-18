@@ -1,0 +1,9 @@
+{
+  "transcript": "03_kestrel_bay_it",
+  "action_items": [
+    {"task": "Rotate the shared Wi-Fi password", "owner": "Ana Lima", "due_date": "2026-11-11"},
+    {"task": "Order replacement laptops for the front desk", "owner": "Ben Carter", "due_date": "2026-11-13"},
+    {"task": "Schedule a phishing awareness session for staff", "owner": "Chloe Park", "due_date": null}
+  ],
+  "notes": "'This week' resolves to Friday 2026-11-13. 'Sometime next month' is too vague for a date. The printer has no owner."
+}

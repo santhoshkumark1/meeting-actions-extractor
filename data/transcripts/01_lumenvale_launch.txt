@@ -1,0 +1,14 @@
+TITLE: Insights Dashboard launch sync
+COMPANY: Lumenvale Analytics (fictional)
+DATE: 2026-09-14
+ATTENDEES: Priya Raman, Marcus Ode, Elena Voss, Tomas Brandt
+---
+[00:00] Priya Raman: Thanks everyone. Goal today is to lock the plan for the dashboard launch on Friday.
+[00:12] Marcus Ode: Sales keeps asking about the new tiers. I'll send the updated pricing deck to the sales team by Wednesday.
+[00:31] Priya Raman: Great. Elena, where are we on the login timeout bug?
+[00:38] Elena Voss: Reproduced it yesterday. I'll fix the login timeout bug before Friday's release.
+[00:52] Tomas Brandt: For the record, I already finished the API reference docs last week.
+[01:05] Priya Raman: Nice. We still need a customer FAQ though.
+[01:10] Tomas Brandt: I can draft the customer FAQ. I'll have it ready by the end of the month.
+[01:24] Marcus Ode: Maybe someday we should redo the onboarding videos, they're pretty dated.
+[01:30] Priya Raman: Agreed, but that's not for this quarter. Let's wrap there.
